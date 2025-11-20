@@ -322,6 +322,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </form>
         <a class="back-link" href="index.php"><i class="fa-solid fa-arrow-left"></i> Volver al inicio</a>
     </div>
-    <!-- Elimina el script de partículas -->
+    <!-- Elimina el script de partículas de articulos premium --
 </body>
 </html>
